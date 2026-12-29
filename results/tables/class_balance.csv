@@ -1,0 +1,5 @@
+Stage,Class,Count
+Before SMOTE,Negative,407
+Before SMOTE,Positive,648
+After SMOTE,Negative,648
+After SMOTE,Positive,648

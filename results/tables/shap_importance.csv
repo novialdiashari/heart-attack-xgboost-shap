@@ -1,0 +1,9 @@
+Feature,Mean |SHAP|
+troponin,4.71959
+kcm,2.8418653
+pressurehight,0.4161177
+pressurelow,0.34710214
+gender,0.32270738
+glucose,0.29819858
+impluse,0.12831235
+age,0.058987457

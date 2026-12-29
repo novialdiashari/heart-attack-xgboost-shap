@@ -1,0 +1,5 @@
+row,age,gender,impluse,pressurehight,pressurelow,glucose,kcm,troponin,actual,predicted,prob_positive,error
+147,44,0,91,100,71,116.0,7.02,0.014,0,1,0.9982383,False Positive
+209,60,1,68,42,64,106.0,0.879,0.426,0,1,0.99878496,False Positive
+999,29,0,74,223,118,86.0,4.93,0.003,1,0,0.011935698,False Negative
+267,33,1,90,139,67,50.0,0.813,0.004,1,0,0.0016427727,False Negative
